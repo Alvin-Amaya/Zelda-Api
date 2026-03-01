@@ -1,11 +1,11 @@
 ﻿using Zelda_Api.Enities;
 using Zelda_Api.Services;
 
-GameService gameService = new GameService();
-List<Game> games = await gameService.GetGames();
+ProviderService<Game> gameService = new ProviderService<Game>("games");
+List<Game> games = await gameService.GetElements();
 
 Console.WriteLine("Zelda Games:");
 foreach (var game in games)
 {
-    Console.WriteLine($"{game.name}");
+    Console.WriteLine(game);
 }

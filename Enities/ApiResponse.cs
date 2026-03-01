@@ -4,8 +4,8 @@ using System.Text;
 
 namespace Zelda_Api.Enities
 {
-    internal class ApiResponse
+    internal class ApiResponse<T>
     {
-        public List<Game> Data { get; set; }
+        public List<T> Data { get; set; }
     }
 }
