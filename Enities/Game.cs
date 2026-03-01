@@ -12,5 +12,14 @@ namespace Zelda_Api.Enities
         public string developer { get; set; }
         public string publisher { get; set; }
         public string released_date { get; set; }
+
+        public override string ToString()
+        {
+            return "\nGame: " + name + "\n" +
+                   "Description: " + description + "\n" +
+                   "Developer: " + developer + "\n" +
+                   "Publisher: " + publisher + "\n" +
+                   "Released Date: " + released_date;
+        }
     }
 }
