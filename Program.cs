@@ -1,6 +1,8 @@
 ﻿using Zelda_Api.Enities;
 using Zelda_Api.Services;
 
+Console.WriteLine("Fetching data from Zelda API...");
+
 ProviderService<Game> gameService = new ProviderService<Game>("games");
 List<Game> games = await gameService.GetElements();
 
@@ -33,7 +35,7 @@ void printElements<T>(List<T> elements, string message)
 
 while (true)
 {
-    Console.WriteLine("\nEnter a number for selection" +
+    Console.WriteLine("\n== Menu ==" +
         "\n1. Games" +
         "\n2. Characters" +
         "\n3. Bosses" +
@@ -41,7 +43,8 @@ while (true)
         "\n5. Places" +
         "\n6. Monsters" +
         "\n7. Items" +
-        "\n0. Exit");
+        "\n0. Exit" +
+        "\nEnter Selection: ");
     int input = Convert.ToInt32(Console.ReadLine());
 
     switch (input)
