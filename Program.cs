@@ -1,4 +1,6 @@
-﻿using Zelda_Api.Enities;
+﻿// Alvin Amaya | 20241930068
+
+using Zelda_Api.Enities;
 using Zelda_Api.Services;
 
 Console.WriteLine("Fetching data from Zelda API...");
@@ -43,8 +45,8 @@ while (true)
         "\n5. Places" +
         "\n6. Monsters" +
         "\n7. Items" +
-        "\n0. Exit" +
-        "\nEnter Selection: ");
+        "\n0. Exit");
+    Console.Write("Select an option: ");
     int input = Convert.ToInt32(Console.ReadLine());
 
     switch (input)
